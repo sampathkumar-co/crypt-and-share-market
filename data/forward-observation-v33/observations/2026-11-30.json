@@ -1,0 +1,106 @@
+{
+  "action": "CASH_NO_TRADE",
+  "authorizes_shadow_paper": false,
+  "authorizes_trading": false,
+  "cannot_replace_forward_evidence": true,
+  "cash_evidence": {
+    "latest_known_annual_rate": 0.0435,
+    "latest_known_date": "2026-11-27",
+    "normalized_sha256": "b9209c6fa7b46dd330c738c0fbc0aaefb42e667fd0646e473d2729d8526f713e",
+    "observation_count": 11309,
+    "series_id": "H15/H15/RIFLGFCM03_N.B"
+  },
+  "changes_track_a": false,
+  "completed_candle_date_utc": "2026-11-30",
+  "continuity": {
+    "gap_reset": false,
+    "has_prior_observation": true,
+    "prior_calendar_day_present": true
+  },
+  "data_cutoff_utc": "2026-11-30T23:59:59.999999Z",
+  "decision_reason": "risk_conditions_not_qualified",
+  "earliest_eligible_effective_open_utc": "2026-12-02T00:00:00Z",
+  "features": {
+    "BTC": {
+      "close": 59539.5,
+      "drawdown_20": -0.19462452671619535,
+      "return_1": -0.006661795030931561,
+      "return_120": -0.06236254810865405,
+      "return_20": -0.1921136933808263,
+      "return_200": -0.26566418420266846,
+      "return_5": -0.013977491537010667,
+      "return_60": -0.2982864917365292,
+      "sma_100": 76887.7483,
+      "sma_200": 71498.5386,
+      "sma_50": 72835.8608,
+      "trend_score": -8.641209114125692,
+      "volatility_20": 0.02291523109994054
+    },
+    "ETH": {
+      "close": 1663.5,
+      "drawdown_20": -0.19001037137306265,
+      "return_1": 0.005415402468359698,
+      "return_120": -0.1167334802346881,
+      "return_20": -0.18876610519950454,
+      "return_200": -0.2713790143139969,
+      "return_5": -0.015901749902388906,
+      "return_60": -0.3851413786730734,
+      "sma_100": 2327.8611,
+      "sma_200": 2096.9432500000003,
+      "sma_50": 2099.6614,
+      "trend_score": -7.705028294941605,
+      "volatility_20": 0.030275315458835682
+    }
+  },
+  "fingerprints": {
+    "frozen_model_sha256": "4eae94c73b52ca93dc44a780e833be834e9f9b11f98380a25b410068457a85bb",
+    "implementation_sha256": "cf1dc9c096fa9eb29467cd4c324798c519a7d68eeca13112a34c0cd7215c1a68",
+    "protocol_sha256": "b75cde366a938cb6c14b30029b06996c3979022d84ecf69c93d8ac5439adf266",
+    "scheduled_execution_sha256": "f19eb507942e022bae0c42a271b8ba709cf808677b48358fbf1429692e56a71a",
+    "source_implementation_sha256": "c37209fa243ce0e8e069eee128fe62aa13f85f49def340ef7cd4bb679658bfc8"
+  },
+  "frozen_model": {
+    "drawdown_brake": 0.2,
+    "maximum_exposure": 0.1,
+    "model_id": "sma100-rebalance10-top1-exposure10-vol2-brake20",
+    "rebalance_days": 10,
+    "sma_length": 100,
+    "top_n": 1,
+    "volatility_target": 0.02
+  },
+  "historical_promotion_evidence": {
+    "coinbase_replication_report_sha256": "c8a2bf7204681cdd5ce642886a42ea361f016008d908cfa16d299798cb9fefc4",
+    "corrected_binance_report_sha256": "90dea7bcc12274146f730ba5a5cd9f93179ff944211ff07de849aca68e468c22"
+  },
+  "history_days": 260,
+  "minimum_cash_target": null,
+  "mode": "DAILY_FORWARD_YIELD_TREND_OBSERVATION_ONLY",
+  "operational_latency_days": 1,
+  "paper_only": true,
+  "price_provider": "coinbase-exchange-public-rest",
+  "products": {
+    "BTC": "BTC-USD",
+    "ETH": "ETH-USD"
+  },
+  "recommended_target_weights": null,
+  "report_sha256": "b0c465d2cd8c1249b57633b306654b07c01ec50574296bea7a5155eabf98c27d",
+  "schema_version": "3.3-daily-forward-observation",
+  "source_fingerprints": {
+    "coinbase_btc_normalized_sha256": "028a859d42b03a6377358b26f05c4cfacedbe3507f06d8ca16d9cc4dfa38fa30",
+    "coinbase_eth_normalized_sha256": "2456e014c61fbe5f7b67e8b03cabe9e68972b85df26f77a4b6255133cc5946e9",
+    "h15_normalized_sha256": "b9209c6fa7b46dd330c738c0fbc0aaefb42e667fd0646e473d2729d8526f713e",
+    "prior_observation_file_sha256": "18d9dfeb175267a3dc551966bacd049749cc3036660dfa3435eebde7eebe6a3d"
+  },
+  "state_after": {
+    "age": 0,
+    "selected_assets": [],
+    "sleeve": "cash"
+  },
+  "state_before": {
+    "age": 0,
+    "selected_assets": [],
+    "sleeve": "cash"
+  },
+  "target_changing_action": false,
+  "trade_required": false
+}
