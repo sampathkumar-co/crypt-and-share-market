@@ -1,0 +1,403 @@
+{
+  "normalized_file_sha256": "62073a5402a0729e917415f740202eeb2a32e84fc2f3d9c0a5d9b1ba0f75910e",
+  "normalized_path": "normalized/20261202T200906.965331Z.json",
+  "record_sha256": "060ba9f7ac7ed1d94000c96606388ef906fe5d5dc5df9a562841c55df7248686",
+  "schema_version": "2.0",
+  "snapshot_id": "20261202T200906.965331Z",
+  "source_errors": {},
+  "sources": [
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-AVAX-book-2b81e6e2161ebceace546784dfc5cd36ce1e0f4a32bf7b7ce439cdb27d825587.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/AVAX-USD/book?level=2"
+      },
+      "sha256": "2b81e6e2161ebceace546784dfc5cd36ce1e0f4a32bf7b7ce439cdb27d825587",
+      "source": "coinbase-AVAX-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-AVAX-ticker-63a3940a2d340130ee55d9251c141bd4a8ebbfe179e080e02de43e8f472abe68.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/AVAX-USD/ticker"
+      },
+      "sha256": "63a3940a2d340130ee55d9251c141bd4a8ebbfe179e080e02de43e8f472abe68",
+      "source": "coinbase-AVAX-ticker"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-AVAX-trades-03ee527adf477321f0e75f9df1aa49a07ed6c9c4bfe3e029a309ff180e46ee7d.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/AVAX-USD/trades?limit=1000"
+      },
+      "sha256": "03ee527adf477321f0e75f9df1aa49a07ed6c9c4bfe3e029a309ff180e46ee7d",
+      "source": "coinbase-AVAX-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-BTC-book-a35552c78dbbeb0d8e1d87163fc1fb0532b60dfa93eaf4f02f1855444aba988b.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/book?level=2"
+      },
+      "sha256": "a35552c78dbbeb0d8e1d87163fc1fb0532b60dfa93eaf4f02f1855444aba988b",
+      "source": "coinbase-BTC-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-BTC-ticker-6d96265573f15ae5407fb8d72317dfdccfee0c7bc4ff6b53859387b5308b962e.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker"
+      },
+      "sha256": "6d96265573f15ae5407fb8d72317dfdccfee0c7bc4ff6b53859387b5308b962e",
+      "source": "coinbase-BTC-ticker"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-BTC-trades-607eef3d8ed0ddcc05e642b06f381c0460c68c446d9f3b7c793f41e45f61b4d5.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000"
+      },
+      "sha256": "607eef3d8ed0ddcc05e642b06f381c0460c68c446d9f3b7c793f41e45f61b4d5",
+      "source": "coinbase-BTC-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-DOGE-book-02c693605c15fc60a7b8dce52cf4993950c150f9cb8459ddcd521b48c1d74e3a.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/DOGE-USD/book?level=2"
+      },
+      "sha256": "02c693605c15fc60a7b8dce52cf4993950c150f9cb8459ddcd521b48c1d74e3a",
+      "source": "coinbase-DOGE-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-DOGE-ticker-60c4b5151d339070157cc9ea07eeeaf64a68aab6f7672e341304b0e90aadd604.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/DOGE-USD/ticker"
+      },
+      "sha256": "60c4b5151d339070157cc9ea07eeeaf64a68aab6f7672e341304b0e90aadd604",
+      "source": "coinbase-DOGE-ticker"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-DOGE-trades-6f84749cf08f9b78d06e463fbc44e82673b453716525df58d264b749cfcf1ce6.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/DOGE-USD/trades?limit=1000"
+      },
+      "sha256": "6f84749cf08f9b78d06e463fbc44e82673b453716525df58d264b749cfcf1ce6",
+      "source": "coinbase-DOGE-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-ETH-book-957c2b48817c5100b09f9f1f8135e0e0e22d1cce62ac84190ef8789959043c49.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/book?level=2"
+      },
+      "sha256": "957c2b48817c5100b09f9f1f8135e0e0e22d1cce62ac84190ef8789959043c49",
+      "source": "coinbase-ETH-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-ETH-ticker-81cc1f2b31cbb4c7f9e0cb1aad709ad7d141d04bd59c2146bc18bcaa43794f4b.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/ticker"
+      },
+      "sha256": "81cc1f2b31cbb4c7f9e0cb1aad709ad7d141d04bd59c2146bc18bcaa43794f4b",
+      "source": "coinbase-ETH-ticker"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-ETH-trades-cbabfefe6feedd8b6ddcb15f36b1d604ab02a5d04c2b59f8d27dc94b685e7a0b.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/ETH-USD/trades?limit=1000"
+      },
+      "sha256": "cbabfefe6feedd8b6ddcb15f36b1d604ab02a5d04c2b59f8d27dc94b685e7a0b",
+      "source": "coinbase-ETH-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-LINK-book-0ac592643bcafd589d87a21ac56810536aa494620c0632c947abda7b358f79d4.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/LINK-USD/book?level=2"
+      },
+      "sha256": "0ac592643bcafd589d87a21ac56810536aa494620c0632c947abda7b358f79d4",
+      "source": "coinbase-LINK-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-LINK-ticker-9bd194bdee75949a163f1efb7c25e64db053fe7ca9536e4ff1929090161ed316.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/LINK-USD/ticker"
+      },
+      "sha256": "9bd194bdee75949a163f1efb7c25e64db053fe7ca9536e4ff1929090161ed316",
+      "source": "coinbase-LINK-ticker"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-LINK-trades-19a137705616c91c5ac17dc894097c35d9d5f84f6cee6279d65c260f1edf4d1a.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/LINK-USD/trades?limit=1000"
+      },
+      "sha256": "19a137705616c91c5ac17dc894097c35d9d5f84f6cee6279d65c260f1edf4d1a",
+      "source": "coinbase-LINK-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-SOL-book-ef05b19b1e81178384916816df6a54b1cea165bca6cc5a73e2b3cd944f004049.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/book?level=2"
+      },
+      "sha256": "ef05b19b1e81178384916816df6a54b1cea165bca6cc5a73e2b3cd944f004049",
+      "source": "coinbase-SOL-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-SOL-ticker-0f4842310b824826b17b02119786438977d84bc1abde411475308528780fde9b.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/ticker"
+      },
+      "sha256": "0f4842310b824826b17b02119786438977d84bc1abde411475308528780fde9b",
+      "source": "coinbase-SOL-ticker"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinbase-SOL-trades-b846049ec17f9644c71da7d4c4832c3e6e397d628a829657ec45007890e0101e.raw",
+      "request": {
+        "method": "GET",
+        "payload": null,
+        "url": "https://api.exchange.coinbase.com/products/SOL-USD/trades?limit=1000"
+      },
+      "sha256": "b846049ec17f9644c71da7d4c4832c3e6e397d628a829657ec45007890e0101e",
+      "source": "coinbase-SOL-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinmetrics-usdc-6851af28f5e3f2f205090631063b969708c9d1135535a6d8cc085e2ed2932af2.raw",
+      "request": {
+        "method": "GET",
+        "url": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/usdc.csv"
+      },
+      "sha256": "6851af28f5e3f2f205090631063b969708c9d1135535a6d8cc085e2ed2932af2",
+      "source": "coinmetrics-usdc"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/coinmetrics-usdt-bc6cec81ee5958009964d9fbb0f81f75f590869a7aabe2add5abcd10ced32b39.raw",
+      "request": {
+        "method": "GET",
+        "url": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/usdt.csv"
+      },
+      "sha256": "bc6cec81ee5958009964d9fbb0f81f75f590869a7aabe2add5abcd10ced32b39",
+      "source": "coinmetrics-usdt"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/fred-DGS10-681e41feda6cadac0ac5f7bcb4897fc8387efd9bf0cb5b411dae30bdc4a4a42d.raw",
+      "request": {
+        "method": "GET",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10"
+      },
+      "sha256": "681e41feda6cadac0ac5f7bcb4897fc8387efd9bf0cb5b411dae30bdc4a4a42d",
+      "source": "fred-DGS10"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/fred-DTWEXBGS-429e12b4f6b27214324945245225d2bcb877ee31fddc03a33ad6026b9c72c5bf.raw",
+      "request": {
+        "method": "GET",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS"
+      },
+      "sha256": "429e12b4f6b27214324945245225d2bcb877ee31fddc03a33ad6026b9c72c5bf",
+      "source": "fred-DTWEXBGS"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/fred-VIXCLS-10a2d8582f166313520c913ab61244c583a2a1872297ad285a0c4828bd6c829a.raw",
+      "request": {
+        "method": "GET",
+        "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS"
+      },
+      "sha256": "10a2d8582f166313520c913ab61244c583a2a1872297ad285a0c4828bd6c829a",
+      "source": "fred-VIXCLS"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-AVAX-book-0178810fa9d7000950e9ed457d0c8686054a6e670a1d20419b70299789a6b728.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "AVAX",
+          "type": "l2Book"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "0178810fa9d7000950e9ed457d0c8686054a6e670a1d20419b70299789a6b728",
+      "source": "hyperliquid-AVAX-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-AVAX-trades-5dc8257bdf581600f22859c2e1641a87b3945852a86c9b500f38b7d178e7045a.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "AVAX",
+          "type": "recentTrades"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "5dc8257bdf581600f22859c2e1641a87b3945852a86c9b500f38b7d178e7045a",
+      "source": "hyperliquid-AVAX-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-BTC-book-7c778971306a0e81c555fc6eff3f325fbcba786fc31561b658e3078450422deb.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "BTC",
+          "type": "l2Book"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "7c778971306a0e81c555fc6eff3f325fbcba786fc31561b658e3078450422deb",
+      "source": "hyperliquid-BTC-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-BTC-trades-84ceec1e58a08142276f8895dc8bbf57fd880014893382c37268668d485fa57a.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "BTC",
+          "type": "recentTrades"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "84ceec1e58a08142276f8895dc8bbf57fd880014893382c37268668d485fa57a",
+      "source": "hyperliquid-BTC-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-DOGE-book-4a840bb9256aac25b4ce24314b3bdf004ff63ba29f0f15a490d8f6a3d5e8f221.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "DOGE",
+          "type": "l2Book"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "4a840bb9256aac25b4ce24314b3bdf004ff63ba29f0f15a490d8f6a3d5e8f221",
+      "source": "hyperliquid-DOGE-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-DOGE-trades-a8fd69606728a3fe25ea64b111d1bfeacb0eafce75a8b1451e078c0f28891db9.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "DOGE",
+          "type": "recentTrades"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "a8fd69606728a3fe25ea64b111d1bfeacb0eafce75a8b1451e078c0f28891db9",
+      "source": "hyperliquid-DOGE-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-ETH-book-038315a49c962c4b5cabc960e1103caa6c54504579f781f715f783886e9ba89e.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "ETH",
+          "type": "l2Book"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "038315a49c962c4b5cabc960e1103caa6c54504579f781f715f783886e9ba89e",
+      "source": "hyperliquid-ETH-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-ETH-trades-2c8661fb746f05254fd3eee870cfeee20257a04bb980f80bc36e31386751dac1.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "ETH",
+          "type": "recentTrades"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "2c8661fb746f05254fd3eee870cfeee20257a04bb980f80bc36e31386751dac1",
+      "source": "hyperliquid-ETH-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-LINK-book-4d3ccb2066f60316707d4f66b6512f74f1b266f024d9b34ff55d73b9a43639ee.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "LINK",
+          "type": "l2Book"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "4d3ccb2066f60316707d4f66b6512f74f1b266f024d9b34ff55d73b9a43639ee",
+      "source": "hyperliquid-LINK-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-LINK-trades-188bc883b7be806983713fffd4389b2a4770b4520af282f2c34bdd24f24f9e79.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "LINK",
+          "type": "recentTrades"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "188bc883b7be806983713fffd4389b2a4770b4520af282f2c34bdd24f24f9e79",
+      "source": "hyperliquid-LINK-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-SOL-book-52f2d574304cf816720ae3efa39f0e3712fce5eacfc17093cc8d8861799bacf6.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "SOL",
+          "type": "l2Book"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "52f2d574304cf816720ae3efa39f0e3712fce5eacfc17093cc8d8861799bacf6",
+      "source": "hyperliquid-SOL-book"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-SOL-trades-3572333818affe75a291b38fdc74d28e5c82a41066464d82288d28557eee5c07.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "coin": "SOL",
+          "type": "recentTrades"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "3572333818affe75a291b38fdc74d28e5c82a41066464d82288d28557eee5c07",
+      "source": "hyperliquid-SOL-trades"
+    },
+    {
+      "raw_path": "raw/20261202T200906.965331Z/hyperliquid-meta-contexts-094d49704270b99eb2236ee25ec4e49fdde6abe07e5b66a424e3cb4bc16f9420.raw",
+      "request": {
+        "method": "POST",
+        "payload": {
+          "type": "metaAndAssetCtxs"
+        },
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "sha256": "094d49704270b99eb2236ee25ec4e49fdde6abe07e5b66a424e3cb4bc16f9420",
+      "source": "hyperliquid-meta-contexts"
+    }
+  ]
+}
