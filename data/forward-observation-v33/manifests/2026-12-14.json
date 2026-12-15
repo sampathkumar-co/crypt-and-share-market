@@ -1,0 +1,50 @@
+{
+  "authorizes_shadow_paper": false,
+  "authorizes_trading": false,
+  "completed_candle_date_utc": "2026-12-14",
+  "forward_observation_branch": "forward-observation/v33",
+  "forward_observation_head_before_append": "246d9ee09ce5db2d4f55c66ac206437b409dc3a3",
+  "observation_file": "2026-12-14.json",
+  "observation_file_sha256": "c0f4471fa7b3a8d22fd282656a635d7c9d1b927d354bc91f23a67be926af5eae",
+  "observation_report_sha256": "e8220f101fb62d16d4650deb0b7a5b6eec5d8476deba1b5819434e6a6e0a99db",
+  "paper_only": true,
+  "schema_version": "3.3-daily-forward-source-manifest",
+  "source_inventory": [
+    {
+      "key": "cash:DGS3MO",
+      "latest_known_annual_rate": 0.0437,
+      "latest_known_date": "2026-12-11",
+      "normalized_sha256": "7c20ab3fd19e4beac0e2459fadf0d71e9cdd523cf79796908f4ac8df077cfb5e",
+      "observation_count": 11319,
+      "provider": "federal_reserve_h15",
+      "raw_sha256": "e339ed155fde02aba0760b6925df37a2cc1f1bb1da5544f1041ea8471cbfe911",
+      "series_id": "H15/H15/RIFLGFCM03_N.B",
+      "url": "https://www.federalreserve.gov/datadownload/Output.aspx?filetype=csv&from=&label=include&lastobs=&layout=seriescolumn&rel=H15&series=bf17364827e38702b42a58cf8eaa3f78&to=&type=package"
+    },
+    {
+      "first_date": "2026-03-30",
+      "key": "coinbase:BTC",
+      "last_date": "2026-12-14",
+      "normalized_sha256": "fc6e68526ce2b9297d982a446f477029c4cf2b9a8602d1ec6f1ae5f4f5365d49",
+      "product": "BTC-USD",
+      "provider": "coinbase-exchange-public-rest",
+      "raw_sha256": "67f9cfd6f9aa973fe0b2b5491c2c980504e567bdcc1ed8985cd56de29ac6da0f",
+      "rows": 260,
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400&start=2026-03-30T00%3A00%3A00Z&end=2026-12-15T00%3A00%3A00Z"
+    },
+    {
+      "first_date": "2026-03-30",
+      "key": "coinbase:ETH",
+      "last_date": "2026-12-14",
+      "normalized_sha256": "dc296cc3500f0691966747ebd02b0d504a89ac085d998a6744737f1b47c62c2f",
+      "product": "ETH-USD",
+      "provider": "coinbase-exchange-public-rest",
+      "raw_sha256": "b63bfd22121fb6936a8b877dbf19fe133339cf78f2ec45970d5257f1f4509475",
+      "rows": 260,
+      "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=86400&start=2026-03-30T00%3A00%3A00Z&end=2026-12-15T00%3A00%3A00Z"
+    }
+  ],
+  "source_inventory_sha256": "b70f5f325a77aaced54ab26cf6017f8751efb8f386700ef5c5ee789c44999762",
+  "workflow_run_attempt": "1",
+  "workflow_run_id": "49629028417"
+}
