@@ -1,0 +1,1351 @@
+{
+  "asset_diagnostics": {
+    "AVAX": {
+      "available": true,
+      "features": {
+        "basis_bps": 6.058986010868406,
+        "basis_recovery_1h_bps": -3.414604122298215,
+        "funding": 7.292e-06,
+        "open_interest_base": 1481959.6600000001,
+        "open_interest_change_24h": 0.04688347304639673,
+        "open_interest_change_6h": 0.005335723772895706,
+        "perp_flow_imbalance": 0.7219849073186989,
+        "prior_basis_bps": 9.47359013316662,
+        "spot_book_imbalance": 0.2978176471573914,
+        "spot_mid": 5.6115,
+        "spot_return_1h": 0.0030386987219590544,
+        "spot_return_24h": 0.018143880976140947,
+        "spot_return_6h": 0.011445565969718796,
+        "spot_taker_imbalance": -0.053497795778948094
+      },
+      "retained_score": null,
+      "retained_sleeve": null,
+      "sleeves": {
+        "capitulation_recovery_proxy": {
+          "conditions": {
+            "basis_recovery": false,
+            "funding": true,
+            "hourly_recovery": true,
+            "open_interest_change_24h": false,
+            "spot_book_imbalance": true,
+            "spot_return_24h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_24h",
+            "open_interest_change_24h",
+            "spot_taker_imbalance",
+            "basis_recovery"
+          ],
+          "qualified": false
+        },
+        "negative_basis_normalization": {
+          "conditions": {
+            "basis_recovery": false,
+            "bounded_current_basis": false,
+            "funding": false,
+            "hourly_recovery": true,
+            "open_interest_change_24h": false,
+            "prior_negative_basis": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "prior_negative_basis",
+            "basis_recovery",
+            "bounded_current_basis",
+            "open_interest_change_24h",
+            "spot_taker_imbalance",
+            "funding"
+          ],
+          "qualified": false
+        },
+        "spot_led_continuation": {
+          "conditions": {
+            "bounded_basis": true,
+            "funding": true,
+            "open_interest_change_6h": true,
+            "spot_book_imbalance": true,
+            "spot_flow_lead": false,
+            "spot_return_6h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_6h",
+            "spot_taker_imbalance",
+            "spot_flow_lead"
+          ],
+          "qualified": false
+        }
+      }
+    },
+    "BTC": {
+      "available": true,
+      "features": {
+        "basis_bps": 8.806817708861825,
+        "basis_recovery_1h_bps": -0.6708272613820121,
+        "funding": 7.251e-07,
+        "open_interest_base": 44161.15904,
+        "open_interest_change_24h": -0.03145218149059459,
+        "open_interest_change_6h": -0.041269956479283776,
+        "perp_flow_imbalance": 0.37393587527489,
+        "prior_basis_bps": 9.477644970243837,
+        "spot_book_imbalance": 0.9004082517501015,
+        "spot_mid": 45050.325,
+        "spot_return_1h": 0.0012216816602514946,
+        "spot_return_24h": 0.0075914365857725485,
+        "spot_return_6h": 0.002965014806706634,
+        "spot_taker_imbalance": -0.2580516259404198
+      },
+      "retained_score": null,
+      "retained_sleeve": null,
+      "sleeves": {
+        "capitulation_recovery_proxy": {
+          "conditions": {
+            "basis_recovery": false,
+            "funding": true,
+            "hourly_recovery": true,
+            "open_interest_change_24h": false,
+            "spot_book_imbalance": true,
+            "spot_return_24h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_24h",
+            "open_interest_change_24h",
+            "spot_taker_imbalance",
+            "basis_recovery"
+          ],
+          "qualified": false
+        },
+        "negative_basis_normalization": {
+          "conditions": {
+            "basis_recovery": false,
+            "bounded_current_basis": false,
+            "funding": false,
+            "hourly_recovery": true,
+            "open_interest_change_24h": true,
+            "prior_negative_basis": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "prior_negative_basis",
+            "basis_recovery",
+            "bounded_current_basis",
+            "spot_taker_imbalance",
+            "funding"
+          ],
+          "qualified": false
+        },
+        "spot_led_continuation": {
+          "conditions": {
+            "bounded_basis": true,
+            "funding": true,
+            "open_interest_change_6h": false,
+            "spot_book_imbalance": true,
+            "spot_flow_lead": false,
+            "spot_return_6h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_6h",
+            "spot_taker_imbalance",
+            "spot_flow_lead",
+            "open_interest_change_6h"
+          ],
+          "qualified": false
+        }
+      }
+    },
+    "DOGE": {
+      "available": true,
+      "features": {
+        "basis_bps": 7.585052983825058,
+        "basis_recovery_1h_bps": 0.24029447058149245,
+        "funding": -3.7643e-06,
+        "open_interest_base": 400358264.0,
+        "open_interest_change_24h": 0.11948191463197011,
+        "open_interest_change_6h": -0.0023889345286218777,
+        "perp_flow_imbalance": -0.9338434590414877,
+        "prior_basis_bps": 7.3447585132435655,
+        "spot_book_imbalance": -0.01753845612206144,
+        "spot_mid": 0.044825000000000004,
+        "spot_return_1h": -0.0023369686178498217,
+        "spot_return_24h": -0.006317889603192017,
+        "spot_return_6h": 0.0020118475466639474,
+        "spot_taker_imbalance": -0.19112479606848976
+      },
+      "retained_score": null,
+      "retained_sleeve": null,
+      "sleeves": {
+        "capitulation_recovery_proxy": {
+          "conditions": {
+            "basis_recovery": false,
+            "funding": true,
+            "hourly_recovery": false,
+            "open_interest_change_24h": false,
+            "spot_book_imbalance": false,
+            "spot_return_24h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_24h",
+            "open_interest_change_24h",
+            "spot_taker_imbalance",
+            "spot_book_imbalance",
+            "hourly_recovery",
+            "basis_recovery"
+          ],
+          "qualified": false
+        },
+        "negative_basis_normalization": {
+          "conditions": {
+            "basis_recovery": false,
+            "bounded_current_basis": false,
+            "funding": true,
+            "hourly_recovery": false,
+            "open_interest_change_24h": false,
+            "prior_negative_basis": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "prior_negative_basis",
+            "basis_recovery",
+            "bounded_current_basis",
+            "open_interest_change_24h",
+            "spot_taker_imbalance",
+            "hourly_recovery"
+          ],
+          "qualified": false
+        },
+        "spot_led_continuation": {
+          "conditions": {
+            "bounded_basis": true,
+            "funding": true,
+            "open_interest_change_6h": true,
+            "spot_book_imbalance": false,
+            "spot_flow_lead": true,
+            "spot_return_6h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_6h",
+            "spot_taker_imbalance",
+            "spot_book_imbalance"
+          ],
+          "qualified": false
+        }
+      }
+    },
+    "ETH": {
+      "available": true,
+      "features": {
+        "basis_bps": 7.739223663565387,
+        "basis_recovery_1h_bps": -3.5425976565850448,
+        "funding": 1.25e-05,
+        "open_interest_base": 770126.4355999999,
+        "open_interest_change_24h": 0.002153969674219436,
+        "open_interest_change_6h": -0.012724879005434397,
+        "perp_flow_imbalance": -0.17524714134113226,
+        "prior_basis_bps": 11.281821320150431,
+        "spot_book_imbalance": -0.9200484257748578,
+        "spot_mid": 1408.4099999999999,
+        "spot_return_1h": 0.002487694985105815,
+        "spot_return_24h": 0.019548937494796803,
+        "spot_return_6h": 0.0060430729668916605,
+        "spot_taker_imbalance": 0.4763746881071363
+      },
+      "retained_score": null,
+      "retained_sleeve": null,
+      "sleeves": {
+        "capitulation_recovery_proxy": {
+          "conditions": {
+            "basis_recovery": false,
+            "funding": true,
+            "hourly_recovery": true,
+            "open_interest_change_24h": false,
+            "spot_book_imbalance": false,
+            "spot_return_24h": false,
+            "spot_taker_imbalance": true
+          },
+          "failed_conditions": [
+            "spot_return_24h",
+            "open_interest_change_24h",
+            "spot_book_imbalance",
+            "basis_recovery"
+          ],
+          "qualified": false
+        },
+        "negative_basis_normalization": {
+          "conditions": {
+            "basis_recovery": false,
+            "bounded_current_basis": false,
+            "funding": false,
+            "hourly_recovery": true,
+            "open_interest_change_24h": false,
+            "prior_negative_basis": false,
+            "spot_taker_imbalance": true
+          },
+          "failed_conditions": [
+            "prior_negative_basis",
+            "basis_recovery",
+            "bounded_current_basis",
+            "open_interest_change_24h",
+            "funding"
+          ],
+          "qualified": false
+        },
+        "spot_led_continuation": {
+          "conditions": {
+            "bounded_basis": true,
+            "funding": true,
+            "open_interest_change_6h": true,
+            "spot_book_imbalance": false,
+            "spot_flow_lead": true,
+            "spot_return_6h": false,
+            "spot_taker_imbalance": true
+          },
+          "failed_conditions": [
+            "spot_return_6h",
+            "spot_book_imbalance"
+          ],
+          "qualified": false
+        }
+      }
+    },
+    "LINK": {
+      "available": true,
+      "features": {
+        "basis_bps": 6.539664486777674,
+        "basis_recovery_1h_bps": -4.116014990385164,
+        "funding": 1.25e-05,
+        "open_interest_base": 2836350.2,
+        "open_interest_change_24h": 0.0004502175569469635,
+        "open_interest_change_6h": -0.002300475762306964,
+        "perp_flow_imbalance": 0.10615904926654109,
+        "prior_basis_bps": 10.655679477162838,
+        "spot_book_imbalance": -0.37112771990062815,
+        "spot_mid": 7.034000000000001,
+        "spot_return_1h": -0.0006393407686295927,
+        "spot_return_24h": 0.02446839498980502,
+        "spot_return_6h": 0.0009961576775296965,
+        "spot_taker_imbalance": 0.1252728391603986
+      },
+      "retained_score": null,
+      "retained_sleeve": null,
+      "sleeves": {
+        "capitulation_recovery_proxy": {
+          "conditions": {
+            "basis_recovery": false,
+            "funding": true,
+            "hourly_recovery": false,
+            "open_interest_change_24h": false,
+            "spot_book_imbalance": false,
+            "spot_return_24h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_24h",
+            "open_interest_change_24h",
+            "spot_taker_imbalance",
+            "spot_book_imbalance",
+            "hourly_recovery",
+            "basis_recovery"
+          ],
+          "qualified": false
+        },
+        "negative_basis_normalization": {
+          "conditions": {
+            "basis_recovery": false,
+            "bounded_current_basis": false,
+            "funding": false,
+            "hourly_recovery": false,
+            "open_interest_change_24h": false,
+            "prior_negative_basis": false,
+            "spot_taker_imbalance": true
+          },
+          "failed_conditions": [
+            "prior_negative_basis",
+            "basis_recovery",
+            "bounded_current_basis",
+            "open_interest_change_24h",
+            "hourly_recovery",
+            "funding"
+          ],
+          "qualified": false
+        },
+        "spot_led_continuation": {
+          "conditions": {
+            "bounded_basis": true,
+            "funding": true,
+            "open_interest_change_6h": true,
+            "spot_book_imbalance": false,
+            "spot_flow_lead": false,
+            "spot_return_6h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_6h",
+            "spot_taker_imbalance",
+            "spot_book_imbalance",
+            "spot_flow_lead"
+          ],
+          "qualified": false
+        }
+      }
+    },
+    "SOL": {
+      "available": true,
+      "features": {
+        "basis_bps": 8.579855214942977,
+        "basis_recovery_1h_bps": -2.1583998186147646,
+        "funding": 1.25e-05,
+        "open_interest_base": 4505538.26,
+        "open_interest_change_24h": 0.01591476549526627,
+        "open_interest_change_6h": 0.010949975038913262,
+        "perp_flow_imbalance": 0.9805317564266641,
+        "prior_basis_bps": 10.738255033557742,
+        "spot_book_imbalance": 0.0703164243631108,
+        "spot_mid": 55.945,
+        "spot_return_1h": 0.0012527964205817366,
+        "spot_return_24h": 0.007745654327659279,
+        "spot_return_6h": 0.005030090721279024,
+        "spot_taker_imbalance": 0.11350245562505275
+      },
+      "retained_score": null,
+      "retained_sleeve": null,
+      "sleeves": {
+        "capitulation_recovery_proxy": {
+          "conditions": {
+            "basis_recovery": false,
+            "funding": true,
+            "hourly_recovery": true,
+            "open_interest_change_24h": false,
+            "spot_book_imbalance": true,
+            "spot_return_24h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_24h",
+            "open_interest_change_24h",
+            "spot_taker_imbalance",
+            "basis_recovery"
+          ],
+          "qualified": false
+        },
+        "negative_basis_normalization": {
+          "conditions": {
+            "basis_recovery": false,
+            "bounded_current_basis": false,
+            "funding": false,
+            "hourly_recovery": true,
+            "open_interest_change_24h": false,
+            "prior_negative_basis": false,
+            "spot_taker_imbalance": true
+          },
+          "failed_conditions": [
+            "prior_negative_basis",
+            "basis_recovery",
+            "bounded_current_basis",
+            "open_interest_change_24h",
+            "funding"
+          ],
+          "qualified": false
+        },
+        "spot_led_continuation": {
+          "conditions": {
+            "bounded_basis": true,
+            "funding": true,
+            "open_interest_change_6h": true,
+            "spot_book_imbalance": false,
+            "spot_flow_lead": false,
+            "spot_return_6h": false,
+            "spot_taker_imbalance": false
+          },
+          "failed_conditions": [
+            "spot_return_6h",
+            "spot_taker_imbalance",
+            "spot_book_imbalance",
+            "spot_flow_lead"
+          ],
+          "qualified": false
+        }
+      }
+    }
+  },
+  "authorizes_trading": false,
+  "candidate_state": "CASH",
+  "correlation_filter": null,
+  "data_cutoff_utc": "2026-12-16T05:00:00Z",
+  "decision_reason": "no_sleeve_qualified",
+  "fingerprints": {
+    "protocol_sha256": "1c77b0974f784e59e4c7d916db9dae74b5f25ad742f3fc761fca7010d2f5519d",
+    "source_sha256": "afae56619ede5c6e459f826b6709be3b918c51a7c2fb3321d23305a0cfa17fae"
+  },
+  "global_controls": {
+    "broad_dollar_change_7d": 0.004583061774214858,
+    "conservative_cap": true,
+    "macro_available": true,
+    "macro_blocked": false,
+    "stablecoin_available": false,
+    "stablecoin_market_cap_change_7d": null,
+    "total_exposure_cap": 0.25,
+    "vix": 24.61
+  },
+  "input_snapshot_count": 169,
+  "input_snapshots": [
+    {
+      "hour": "2026-12-09T05:00:00Z",
+      "record_sha256": "2b57513625d5f6c88f5e438b42e911355dce057388acd200b6ab2ace81131a4e",
+      "snapshot_id": "20261209T050901.242370Z"
+    },
+    {
+      "hour": "2026-12-09T06:00:00Z",
+      "record_sha256": "45bd16008caf0add0283b4db4e80e9eec256ba427b16548171acbfec9c4fd321",
+      "snapshot_id": "20261209T060429.274669Z"
+    },
+    {
+      "hour": "2026-12-09T07:00:00Z",
+      "record_sha256": "6a556d11b8182d82ae135b06b3fbe02769354be2be0f72a87928481e248ed83a",
+      "snapshot_id": "20261209T070914.027450Z"
+    },
+    {
+      "hour": "2026-12-09T08:00:00Z",
+      "record_sha256": "ae5de8f097bd7ef5fdf0919318343c8f904e5590540141318cebd90acc021dac",
+      "snapshot_id": "20261209T080916.628044Z"
+    },
+    {
+      "hour": "2026-12-09T09:00:00Z",
+      "record_sha256": "6d754c4645ada23844a666a35beed46bacc3125c53d1b8c5e7fb297f1e6ac793",
+      "snapshot_id": "20261209T090922.943269Z"
+    },
+    {
+      "hour": "2026-12-09T10:00:00Z",
+      "record_sha256": "5ee5cb0e6658a06cee320e9465047d09fa40e994d52bd9499755dec8fad70211",
+      "snapshot_id": "20261209T100924.397488Z"
+    },
+    {
+      "hour": "2026-12-09T11:00:00Z",
+      "record_sha256": "c180e1b99790d92327edbe93af473e0ed27dece3817aff8b4ef4d4be1962c7f8",
+      "snapshot_id": "20261209T110913.139957Z"
+    },
+    {
+      "hour": "2026-12-09T12:00:00Z",
+      "record_sha256": "708b0a8124b5f4dc677d01a33b5985ecffabb7006b271385336f9af92606dcab",
+      "snapshot_id": "20261209T120921.579895Z"
+    },
+    {
+      "hour": "2026-12-09T13:00:00Z",
+      "record_sha256": "7ef86b1da1a5536ed1442adc3d709e64617f26af0f4e9dc16508b4622d9b3efa",
+      "snapshot_id": "20261209T130920.302696Z"
+    },
+    {
+      "hour": "2026-12-09T14:00:00Z",
+      "record_sha256": "a6cb3be67b781bcedf29c1480bdeab962beee2e62c71c54ffdd10060919b4eb5",
+      "snapshot_id": "20261209T140922.147303Z"
+    },
+    {
+      "hour": "2026-12-09T15:00:00Z",
+      "record_sha256": "2158cb15c774ab65abd9511874d9908a8a6b3fca935b2c0340208191469b617f",
+      "snapshot_id": "20261209T150916.216949Z"
+    },
+    {
+      "hour": "2026-12-09T16:00:00Z",
+      "record_sha256": "d7f39f2c6140ff3993a6bf8ef2879dde5e40632ab7b7e8a943641ea34b345469",
+      "snapshot_id": "20261209T160912.689797Z"
+    },
+    {
+      "hour": "2026-12-09T17:00:00Z",
+      "record_sha256": "684bb5ba169a0d066eb1eb4d919e649436baa75c69ec4f3a9346d65524f221f7",
+      "snapshot_id": "20261209T170909.572487Z"
+    },
+    {
+      "hour": "2026-12-09T18:00:00Z",
+      "record_sha256": "c0d135e7acce25bc14743bdbd8336dcef90b69ff4aaa030c2fe9d388bdddf576",
+      "snapshot_id": "20261209T180920.530446Z"
+    },
+    {
+      "hour": "2026-12-09T19:00:00Z",
+      "record_sha256": "7a32cf7ca33758962e75ec222ca9601129ea914a4967d9506a1f1f93016a376f",
+      "snapshot_id": "20261209T190914.486167Z"
+    },
+    {
+      "hour": "2026-12-09T20:00:00Z",
+      "record_sha256": "3bd3fbe5c3a18f83067b2f7b548bbc9c3de062ade42c548c58f971d592a354b2",
+      "snapshot_id": "20261209T200918.504633Z"
+    },
+    {
+      "hour": "2026-12-09T21:00:00Z",
+      "record_sha256": "fbf4d476184a3b829ac7b9f23c23ddeca36e4ce2b634d2094b79afdbb4b167eb",
+      "snapshot_id": "20261209T210918.196573Z"
+    },
+    {
+      "hour": "2026-12-09T22:00:00Z",
+      "record_sha256": "20d6db85473725d9591a67b7144236546f3f6220ba92e68f78a60b5d77cb0105",
+      "snapshot_id": "20261209T220907.379268Z"
+    },
+    {
+      "hour": "2026-12-09T23:00:00Z",
+      "record_sha256": "f50359a4d7d632a1b5e48c554f2691577e14527b2a01948bb5c00933b80a5892",
+      "snapshot_id": "20261209T230917.100952Z"
+    },
+    {
+      "hour": "2026-12-10T00:00:00Z",
+      "record_sha256": "a27dfd25766ccf96ac4107bb23f40d1cb42d578ed969f03e83a0bfc1b88d1e38",
+      "snapshot_id": "20261210T000922.023512Z"
+    },
+    {
+      "hour": "2026-12-10T01:00:00Z",
+      "record_sha256": "624214a1b5d259112fed5976f26f5a261de1be491988b12cfbbe5f4b35de7d3d",
+      "snapshot_id": "20261210T010923.709745Z"
+    },
+    {
+      "hour": "2026-12-10T02:00:00Z",
+      "record_sha256": "97dd570499fd4e17a447c8fdfd43f1b843a5fd71eb502a609970db86c2ff9dca",
+      "snapshot_id": "20261210T020908.409480Z"
+    },
+    {
+      "hour": "2026-12-10T03:00:00Z",
+      "record_sha256": "b9b26374b25bd56ae4d98fddddc86fe37a76b09631287dc9850f4706d59f6022",
+      "snapshot_id": "20261210T030923.160000Z"
+    },
+    {
+      "hour": "2026-12-10T04:00:00Z",
+      "record_sha256": "d6e87b5b21c21bfd482bbd11ab78087d8dad8b69b1a0ca16aefcb62eb5dcc7ad",
+      "snapshot_id": "20261210T040917.249334Z"
+    },
+    {
+      "hour": "2026-12-10T05:00:00Z",
+      "record_sha256": "10e9cd366db4153fcd1a1ffc1a8586b4f7be9a1049d8eb2b1b04b2080611aed2",
+      "snapshot_id": "20261210T050918.642955Z"
+    },
+    {
+      "hour": "2026-12-10T06:00:00Z",
+      "record_sha256": "3bb1947b298287b3a38ab54860f8fcc4533c70a821423fcdae2cb7914f0729b5",
+      "snapshot_id": "20261210T060920.330543Z"
+    },
+    {
+      "hour": "2026-12-10T07:00:00Z",
+      "record_sha256": "bfc568fc9bfffa107197b0bdc6f7be0c406594dfa31e8b6fe7bb86e87fc45209",
+      "snapshot_id": "20261210T070919.240421Z"
+    },
+    {
+      "hour": "2026-12-10T08:00:00Z",
+      "record_sha256": "a24740455c5e8586752e676f02817f3c686652001108901ddcb42fa7cce9034b",
+      "snapshot_id": "20261210T080915.644737Z"
+    },
+    {
+      "hour": "2026-12-10T09:00:00Z",
+      "record_sha256": "e126ce3a88ee23387fd4d086b6f07f1ebc1d131bbb9cb5c9bfbb29737307514d",
+      "snapshot_id": "20261210T090921.088809Z"
+    },
+    {
+      "hour": "2026-12-10T10:00:00Z",
+      "record_sha256": "f3cd227fa27615d243a6b26d2b9cf6dfdcacd2ee66a87cb0813712104ae022e3",
+      "snapshot_id": "20261210T100920.755500Z"
+    },
+    {
+      "hour": "2026-12-10T11:00:00Z",
+      "record_sha256": "5bfc21d0813492f74ab5554c60e61768688be50ee9752e872185704d678dbce1",
+      "snapshot_id": "20261210T110907.981317Z"
+    },
+    {
+      "hour": "2026-12-10T12:00:00Z",
+      "record_sha256": "7ee98ec0114c59cffbda9f8c509b13d0964405860631d1cb7c37fda0a870e7d2",
+      "snapshot_id": "20261210T120927.255894Z"
+    },
+    {
+      "hour": "2026-12-10T13:00:00Z",
+      "record_sha256": "ac4d303ca2cd35c3afe7f0f259860bfc77c50f56c421098b1a8658de42c4311c",
+      "snapshot_id": "20261210T130916.936562Z"
+    },
+    {
+      "hour": "2026-12-10T14:00:00Z",
+      "record_sha256": "8823dd3bedf5000bd9a7f0436a183cd392b7d57810e20c9627637115e2a8dc25",
+      "snapshot_id": "20261210T140922.805493Z"
+    },
+    {
+      "hour": "2026-12-10T15:00:00Z",
+      "record_sha256": "fa6a39bab9382688b07837e5d515b409661f54097229d257409d78e240180cf4",
+      "snapshot_id": "20261210T150921.222196Z"
+    },
+    {
+      "hour": "2026-12-10T16:00:00Z",
+      "record_sha256": "7064898280c4a1f64cc570f2708a7e9a596cf459d6234da3db71e4af6561fbd3",
+      "snapshot_id": "20261210T160922.490635Z"
+    },
+    {
+      "hour": "2026-12-10T17:00:00Z",
+      "record_sha256": "e29eb9a8d377870a3ff1f13d719fccc74c5de08250c626318e3959a58b19301d",
+      "snapshot_id": "20261210T170919.447084Z"
+    },
+    {
+      "hour": "2026-12-10T18:00:00Z",
+      "record_sha256": "f39555d311af7e607b5b08d3544a56e9826bc0afb5f22546a583898c27177dd1",
+      "snapshot_id": "20261210T180923.002754Z"
+    },
+    {
+      "hour": "2026-12-10T19:00:00Z",
+      "record_sha256": "cc365197a409cd31b600f6e33d256ee6d90009ff4affb97d0c1f23c083b6ee6f",
+      "snapshot_id": "20261210T190935.660972Z"
+    },
+    {
+      "hour": "2026-12-10T20:00:00Z",
+      "record_sha256": "be19979c03bafacef9daaa5ac3e6531c0822a5ede077f7597b6fefa1c6631c1d",
+      "snapshot_id": "20261210T200919.704952Z"
+    },
+    {
+      "hour": "2026-12-10T21:00:00Z",
+      "record_sha256": "d5760bb7daf37d726c7ed43ce1af50d4febb034ccad7d03ff839769671491cbf",
+      "snapshot_id": "20261210T210923.714502Z"
+    },
+    {
+      "hour": "2026-12-10T22:00:00Z",
+      "record_sha256": "6a5c787126f250dc17bc573f99dcaf5215b569ce4c0d60a584f329c6fed3e1db",
+      "snapshot_id": "20261210T220907.557045Z"
+    },
+    {
+      "hour": "2026-12-10T23:00:00Z",
+      "record_sha256": "fc42cd83835acb5e12a0a8760c4fc21aebeabaa68945760810d627b9a14e1f2d",
+      "snapshot_id": "20261210T230918.129980Z"
+    },
+    {
+      "hour": "2026-12-11T00:00:00Z",
+      "record_sha256": "d2411b3dd0a269867ebaf0ab87f667d7593762220ef796b05ed63366ddb85202",
+      "snapshot_id": "20261211T000527.047537Z"
+    },
+    {
+      "hour": "2026-12-11T01:00:00Z",
+      "record_sha256": "aa30f936ab25a7e19251f2b49e20346cea3a5180342859fadde53f9d1d7361eb",
+      "snapshot_id": "20261211T010911.317141Z"
+    },
+    {
+      "hour": "2026-12-11T02:00:00Z",
+      "record_sha256": "9e35a35f3dad4a8e468173c050e1d78e0fbeea7dd7b89beca1055c8c958f0264",
+      "snapshot_id": "20261211T020911.651428Z"
+    },
+    {
+      "hour": "2026-12-11T03:00:00Z",
+      "record_sha256": "f6be3bbd6412a40a2580a3eaa94b537b1a826577da06e418d4bd4d4cba6c27eb",
+      "snapshot_id": "20261211T030918.354155Z"
+    },
+    {
+      "hour": "2026-12-11T04:00:00Z",
+      "record_sha256": "a8538bba34626abd690d43ce3d24a79be4182c1ab918f9098ab77d860e261f60",
+      "snapshot_id": "20261211T040603.775737Z"
+    },
+    {
+      "hour": "2026-12-11T05:00:00Z",
+      "record_sha256": "5cbed5ef44fcfe0d6d2d08210f878f1e442690d964f8a3f4d3b83872ee3da9b7",
+      "snapshot_id": "20261211T050919.398797Z"
+    },
+    {
+      "hour": "2026-12-11T06:00:00Z",
+      "record_sha256": "36bd8fd57abeb8767e00dc2d1a1324ebe765a2b8a42e59bc5918e60e2055d8dd",
+      "snapshot_id": "20261211T060903.740053Z"
+    },
+    {
+      "hour": "2026-12-11T07:00:00Z",
+      "record_sha256": "0db3a64d462e2232dd92db20cad2a43036216e096be4c597296c684ea20ec10d",
+      "snapshot_id": "20261211T070912.218681Z"
+    },
+    {
+      "hour": "2026-12-11T08:00:00Z",
+      "record_sha256": "7c76192636888d90660da7a7d3cfce05464d2a59442baf9d066a72c51ebc4fe6",
+      "snapshot_id": "20261211T080921.024840Z"
+    },
+    {
+      "hour": "2026-12-11T09:00:00Z",
+      "record_sha256": "718c1e9856e04f613113c2b5c0a64ae9248506ddd6bee1eeea1e0b1d6c9203cb",
+      "snapshot_id": "20261211T090918.053841Z"
+    },
+    {
+      "hour": "2026-12-11T10:00:00Z",
+      "record_sha256": "a6bd87e6136a1da2cb88894acceb50b58f49472bf56a5db4599d682d12c69f4e",
+      "snapshot_id": "20261211T100917.826034Z"
+    },
+    {
+      "hour": "2026-12-11T11:00:00Z",
+      "record_sha256": "3d335861f8e23f0c694bcfbdd763b9fbb9e5d78ff95dc9f76ab6c039246ad898",
+      "snapshot_id": "20261211T110912.897991Z"
+    },
+    {
+      "hour": "2026-12-11T12:00:00Z",
+      "record_sha256": "0034156f185039f6faafc2a87a208f581d27c8fad4148b5dd632faf304449cd0",
+      "snapshot_id": "20261211T120918.023970Z"
+    },
+    {
+      "hour": "2026-12-11T13:00:00Z",
+      "record_sha256": "99b79c6906ffba0c46580d438213de05cdf6c0e84b53a1af4c4cfbcdbdbd26dd",
+      "snapshot_id": "20261211T130911.913783Z"
+    },
+    {
+      "hour": "2026-12-11T14:00:00Z",
+      "record_sha256": "01f9910e5d09fa1c6e04c874f78a08c20dcdd1fcac448e1cb6a847bc2c657386",
+      "snapshot_id": "20261211T140917.164513Z"
+    },
+    {
+      "hour": "2026-12-11T15:00:00Z",
+      "record_sha256": "9080f96405dd72eea4a355c2a2cdae867a574adb6dabb34e4d798969865ccadc",
+      "snapshot_id": "20261211T150918.637711Z"
+    },
+    {
+      "hour": "2026-12-11T16:00:00Z",
+      "record_sha256": "5523bee663ef84d77c79ddaa1a945c09fa1b7a044e492bbb4126a7419846e1dd",
+      "snapshot_id": "20261211T160926.836940Z"
+    },
+    {
+      "hour": "2026-12-11T17:00:00Z",
+      "record_sha256": "5a01a0c8279c9fe8864b8e9f171fe1e765ab98ed7f189030860454e0f335dfce",
+      "snapshot_id": "20261211T170925.311197Z"
+    },
+    {
+      "hour": "2026-12-11T18:00:00Z",
+      "record_sha256": "dc33e2fe6a04b82537673c637f3fd57497a777f4c39f7f174902065f92a121b0",
+      "snapshot_id": "20261211T180918.060654Z"
+    },
+    {
+      "hour": "2026-12-11T19:00:00Z",
+      "record_sha256": "9e4b2fdbfa0e89c5bf2731b2f07971dc2bd369a1858e9fc8673dab97fe5adc0a",
+      "snapshot_id": "20261211T190922.697521Z"
+    },
+    {
+      "hour": "2026-12-11T20:00:00Z",
+      "record_sha256": "0fcc1668fa562b10e2d235636027eae9d5be6824643770ab39f10d78712046f5",
+      "snapshot_id": "20261211T200919.570623Z"
+    },
+    {
+      "hour": "2026-12-11T21:00:00Z",
+      "record_sha256": "5bf55a88cb200808380c58d58e9b696f424498aa4912a13b8ead83cd1ef0ab8b",
+      "snapshot_id": "20261211T210906.556394Z"
+    },
+    {
+      "hour": "2026-12-11T22:00:00Z",
+      "record_sha256": "6c4d71022392dfbc8e69dae1026d3d0d5bd3ba43f9e9b9860b3608d40f5a6ffc",
+      "snapshot_id": "20261211T220913.637412Z"
+    },
+    {
+      "hour": "2026-12-11T23:00:00Z",
+      "record_sha256": "db3f75e263dcf63bbc3cc39cb353b93ca1fefe103508c48d949756d02605ee0e",
+      "snapshot_id": "20261211T230929.953493Z"
+    },
+    {
+      "hour": "2026-12-12T00:00:00Z",
+      "record_sha256": "cfc4eae8ba4d7d070588305e48c21abf71188abd0c876e625eccfecdaa564532",
+      "snapshot_id": "20261212T000929.221051Z"
+    },
+    {
+      "hour": "2026-12-12T01:00:00Z",
+      "record_sha256": "bd9128ee6767fc3f280d63d860de3024935c653146b1146c098b1045509fe6f1",
+      "snapshot_id": "20261212T010914.238585Z"
+    },
+    {
+      "hour": "2026-12-12T02:00:00Z",
+      "record_sha256": "1f388afd039ec85c04b5fa4ef7b397c5f6fc046ad1cdc32918c299fdcc152834",
+      "snapshot_id": "20261212T020916.987434Z"
+    },
+    {
+      "hour": "2026-12-12T03:00:00Z",
+      "record_sha256": "0732133a50a715f789d2f1cf09fe496c279a65f2f67f42f451451f0a3b232dcb",
+      "snapshot_id": "20261212T030910.792249Z"
+    },
+    {
+      "hour": "2026-12-12T04:00:00Z",
+      "record_sha256": "12cae1c1b3015d193418516fc01420667d8ce9de2ba42cb10a378a33d6047ac0",
+      "snapshot_id": "20261212T040912.827087Z"
+    },
+    {
+      "hour": "2026-12-12T05:00:00Z",
+      "record_sha256": "094c186dec0cb2d38fa014c8d85505fad85e92f8a2f1c596269f8de87e8f80c3",
+      "snapshot_id": "20261212T050909.437878Z"
+    },
+    {
+      "hour": "2026-12-12T06:00:00Z",
+      "record_sha256": "4f3f5aaca353d1a0b14122c7d404ec496e836ea7c183a82a96c8b5d209552b45",
+      "snapshot_id": "20261212T060907.848164Z"
+    },
+    {
+      "hour": "2026-12-12T07:00:00Z",
+      "record_sha256": "b5f41d2f5d2e073a9931df8124fc42cf2171d95d48eebc77387b60a7402f8851",
+      "snapshot_id": "20261212T070908.072461Z"
+    },
+    {
+      "hour": "2026-12-12T08:00:00Z",
+      "record_sha256": "3b9713067ed3aabbcc62390083f51f023a22012add3a6a5c228e9887ec9e6625",
+      "snapshot_id": "20261212T080901.509007Z"
+    },
+    {
+      "hour": "2026-12-12T09:00:00Z",
+      "record_sha256": "39749f676ce05a8a0ff992ac84ae84f73d8e1fe4ea1dd8b7f970c9c734de6058",
+      "snapshot_id": "20261212T090918.957028Z"
+    },
+    {
+      "hour": "2026-12-12T10:00:00Z",
+      "record_sha256": "b2fe7e0fccaea144817fb17ad5f9206ff4dea43d5130217ea7638d6425900273",
+      "snapshot_id": "20261212T100914.856233Z"
+    },
+    {
+      "hour": "2026-12-12T11:00:00Z",
+      "record_sha256": "4e3a18d47dee1955089038e5786169ad31de6256c988546918d72e50a2630229",
+      "snapshot_id": "20261212T110919.005670Z"
+    },
+    {
+      "hour": "2026-12-12T12:00:00Z",
+      "record_sha256": "fce440054394cf76749cd5ed7531e18d286e09c02b4931ebc96cc8e535b029be",
+      "snapshot_id": "20261212T120929.194248Z"
+    },
+    {
+      "hour": "2026-12-12T13:00:00Z",
+      "record_sha256": "47d2287365cf412eb375e50fd2283866975473b0fd2bf563440c1c657879370a",
+      "snapshot_id": "20261212T130921.534897Z"
+    },
+    {
+      "hour": "2026-12-12T14:00:00Z",
+      "record_sha256": "43657aebbcfce886529943c584128f32dffb95164eb8fff5547accfb20ed0d4d",
+      "snapshot_id": "20261212T140923.504567Z"
+    },
+    {
+      "hour": "2026-12-12T15:00:00Z",
+      "record_sha256": "47d7a6933db4deacea501a3e4b6e94e781e9aedf2e15da5b4d15b14ea4462784",
+      "snapshot_id": "20261212T150921.361771Z"
+    },
+    {
+      "hour": "2026-12-12T16:00:00Z",
+      "record_sha256": "c08759774d65d538f2ac9cf6be6ee6d9319ccc5c8a0b7b4f833a4e6e0a71d1dd",
+      "snapshot_id": "20261212T160504.767185Z"
+    },
+    {
+      "hour": "2026-12-12T17:00:00Z",
+      "record_sha256": "605043cb63fc21d32d4d3ab9540077592ab17fadd24852dc2769e51d5ed465f4",
+      "snapshot_id": "20261212T170912.419091Z"
+    },
+    {
+      "hour": "2026-12-12T18:00:00Z",
+      "record_sha256": "4178a7c9207314d19f29034035de67c5d52873512856868e52cf63689fda5741",
+      "snapshot_id": "20261212T180917.882994Z"
+    },
+    {
+      "hour": "2026-12-12T19:00:00Z",
+      "record_sha256": "0af0fa37fcf91bf1bf56097db7fb37d14e4dfc8ac34585bba9be1cebb669c7ed",
+      "snapshot_id": "20261212T190910.443089Z"
+    },
+    {
+      "hour": "2026-12-12T20:00:00Z",
+      "record_sha256": "2c545255343fbe1d515462723d9f475f12e02acb68c61b4f84059976bb04d984",
+      "snapshot_id": "20261212T200921.441539Z"
+    },
+    {
+      "hour": "2026-12-12T21:00:00Z",
+      "record_sha256": "fbaea909cd62c903612b32bb8be7e646a5299e8856303e718109a2764ca8a62e",
+      "snapshot_id": "20261212T210906.451086Z"
+    },
+    {
+      "hour": "2026-12-12T22:00:00Z",
+      "record_sha256": "28fbd04b39620bbe87341463cc9593498054af179e5852f87cd503fd65c90a8e",
+      "snapshot_id": "20261212T220924.308390Z"
+    },
+    {
+      "hour": "2026-12-12T23:00:00Z",
+      "record_sha256": "f5a4afe5d4ce3ef7e2117be82f5740dc16eece5f7df5402b052ab0d616440dd5",
+      "snapshot_id": "20261212T230915.292432Z"
+    },
+    {
+      "hour": "2026-12-13T00:00:00Z",
+      "record_sha256": "0e40edcda32fbfb69cea506669e5a37a402268adeb077c1cbaf18d54bbc7ca05",
+      "snapshot_id": "20261213T000418.669791Z"
+    },
+    {
+      "hour": "2026-12-13T01:00:00Z",
+      "record_sha256": "95cdf983608698c4fdbe695e7e302af4a5e2af343aafe51672946e1fccc65c53",
+      "snapshot_id": "20261213T010913.774545Z"
+    },
+    {
+      "hour": "2026-12-13T02:00:00Z",
+      "record_sha256": "343cfb956ae07fc007836ffba7b3062f302a35780ca7af3c63a942ad01d44a9c",
+      "snapshot_id": "20261213T020913.386691Z"
+    },
+    {
+      "hour": "2026-12-13T03:00:00Z",
+      "record_sha256": "a5d19fe3b61d526098883ce3c22e5ed8e61e0f009300503787eeec1d96359add",
+      "snapshot_id": "20261213T030917.078271Z"
+    },
+    {
+      "hour": "2026-12-13T04:00:00Z",
+      "record_sha256": "48235688718860ce755969193b2638ccfbab096db43c227dceb340bbec421701",
+      "snapshot_id": "20261213T040918.320407Z"
+    },
+    {
+      "hour": "2026-12-13T05:00:00Z",
+      "record_sha256": "71b329af83c83b23c5b4ee5de8c0cda415787624603399b17779e1b9b44d21b8",
+      "snapshot_id": "20261213T050913.445323Z"
+    },
+    {
+      "hour": "2026-12-13T06:00:00Z",
+      "record_sha256": "e62861a754114b489b4f787cdb141e6239a45dd2284ac02ef6f39a11552df9d7",
+      "snapshot_id": "20261213T060910.068587Z"
+    },
+    {
+      "hour": "2026-12-13T07:00:00Z",
+      "record_sha256": "2c402cc0bb36337c82978d801f753991946342164f3f1fa4e1fced7f9dfc4684",
+      "snapshot_id": "20261213T070917.453404Z"
+    },
+    {
+      "hour": "2026-12-13T08:00:00Z",
+      "record_sha256": "b0550ed86744c5a5da7de4d888f31881a7722277e5f9c65e71f2501fb9f0088b",
+      "snapshot_id": "20261213T080918.630760Z"
+    },
+    {
+      "hour": "2026-12-13T09:00:00Z",
+      "record_sha256": "a88eddb8e39fbb93f827cf6adba50846880f410a72ce566d627b60323152e2be",
+      "snapshot_id": "20261213T090915.062383Z"
+    },
+    {
+      "hour": "2026-12-13T10:00:00Z",
+      "record_sha256": "30d3c5eb53ea985511414c5d3f7c9b20dbf7e1e787cd6f2a4e23993114c62ad1",
+      "snapshot_id": "20261213T100835.155591Z"
+    },
+    {
+      "hour": "2026-12-13T11:00:00Z",
+      "record_sha256": "f671d1f5363e3351a3f1cda231a3063d9d1539c16e31c2ff8dda23a06491f841",
+      "snapshot_id": "20261213T110916.588194Z"
+    },
+    {
+      "hour": "2026-12-13T12:00:00Z",
+      "record_sha256": "1556a23182d8d37255353d826da2830a1fd00c8cc2aad8836987bb5bdf395fba",
+      "snapshot_id": "20261213T120918.894464Z"
+    },
+    {
+      "hour": "2026-12-13T13:00:00Z",
+      "record_sha256": "27242194656e53d2fa299d900d6d42178baad4c503946aafed7e197a27ab0846",
+      "snapshot_id": "20261213T130724.343774Z"
+    },
+    {
+      "hour": "2026-12-13T14:00:00Z",
+      "record_sha256": "c74ec2672fbdd4d4c515a81db8063ab284b3a8a963d8fbe43909fde501260916",
+      "snapshot_id": "20261213T140913.160896Z"
+    },
+    {
+      "hour": "2026-12-13T15:00:00Z",
+      "record_sha256": "6756cf9f602d1b93d998701f5e8fcb67e1406b4cc499c902d3fa1d4a5f570623",
+      "snapshot_id": "20261213T150926.473426Z"
+    },
+    {
+      "hour": "2026-12-13T16:00:00Z",
+      "record_sha256": "6ae1206e9035da04d4bcfee7080b280add2d9b49e32ad583ce49f62665984b44",
+      "snapshot_id": "20261213T160925.898983Z"
+    },
+    {
+      "hour": "2026-12-13T17:00:00Z",
+      "record_sha256": "e7de7617668e4f6778a32dbd632b9eefa98404d507e49cd84647ade46f0cfa0c",
+      "snapshot_id": "20261213T170921.859672Z"
+    },
+    {
+      "hour": "2026-12-13T18:00:00Z",
+      "record_sha256": "c90540dd58c21afac4bbe843f0f8ef7da35a07dee22fba3f9fb0df6327a3e55f",
+      "snapshot_id": "20261213T180918.384306Z"
+    },
+    {
+      "hour": "2026-12-13T19:00:00Z",
+      "record_sha256": "d534c94c4abb0d0eea1e21b013a4bf34d33fe7b5770e9f10dd21ff9d740d41b7",
+      "snapshot_id": "20261213T190920.563167Z"
+    },
+    {
+      "hour": "2026-12-13T20:00:00Z",
+      "record_sha256": "eef3c46435f17d63f627dc540ebcd8be3efe89c9d2f9cb04d45584d3f01931b2",
+      "snapshot_id": "20261213T200917.935361Z"
+    },
+    {
+      "hour": "2026-12-13T21:00:00Z",
+      "record_sha256": "2f86171a897d2edca2a8b43f3d3991f200d956df0995eed16294d245326647c0",
+      "snapshot_id": "20261213T210917.925968Z"
+    },
+    {
+      "hour": "2026-12-13T22:00:00Z",
+      "record_sha256": "2be198e23c313d97c241bc0c081e9177dcb4445a8f523a8cd9105bd34dd5a248",
+      "snapshot_id": "20261213T220910.058469Z"
+    },
+    {
+      "hour": "2026-12-13T23:00:00Z",
+      "record_sha256": "eda2c9810d4c33558a152962f27a634fe8428b99a6119e02da1cb65ab0b4acda",
+      "snapshot_id": "20261213T230911.951359Z"
+    },
+    {
+      "hour": "2026-12-14T00:00:00Z",
+      "record_sha256": "903a9467b2be519835f1b202aa91ceb1e614f1a2cbd39e6993db074014fed96c",
+      "snapshot_id": "20261214T000907.704866Z"
+    },
+    {
+      "hour": "2026-12-14T01:00:00Z",
+      "record_sha256": "c775d1dec7f90c06221132d76cfefb41c0860ea87c3520283934c18370cf6776",
+      "snapshot_id": "20261214T010908.090289Z"
+    },
+    {
+      "hour": "2026-12-14T02:00:00Z",
+      "record_sha256": "050d7bf580fa1a2966f074892e949eb43d256b2476c1744e0576cb2b2538e0a4",
+      "snapshot_id": "20261214T020518.301119Z"
+    },
+    {
+      "hour": "2026-12-14T03:00:00Z",
+      "record_sha256": "6c74262898439c2b5fddb74e938c167a4b9b68f5b28e7fe60bcc0c89e2fd3d4f",
+      "snapshot_id": "20261214T030928.754104Z"
+    },
+    {
+      "hour": "2026-12-14T04:00:00Z",
+      "record_sha256": "39dd32d15bdaed090f0c2f5799d9aebbb63239612989583d6d45594b61187cec",
+      "snapshot_id": "20261214T040922.668158Z"
+    },
+    {
+      "hour": "2026-12-14T05:00:00Z",
+      "record_sha256": "9e148826304757e1af2ad7c5148e7944e9113055da63607ae8ece9a4c6347f6f",
+      "snapshot_id": "20261214T050209.820771Z"
+    },
+    {
+      "hour": "2026-12-14T06:00:00Z",
+      "record_sha256": "8f810cca66e1ca61d37fb688c738c63ced6396b76a3aa169fc52cf8d603f9316",
+      "snapshot_id": "20261214T060911.577935Z"
+    },
+    {
+      "hour": "2026-12-14T07:00:00Z",
+      "record_sha256": "38fcd027571904280441067e82060e83def01a287e25e476bec9f6ae6fcd496d",
+      "snapshot_id": "20261214T070926.545956Z"
+    },
+    {
+      "hour": "2026-12-14T08:00:00Z",
+      "record_sha256": "2aff1ac614e0dcf060706617278a495d6cf4b9f7be5f0dfa528e6790ec21eeaa",
+      "snapshot_id": "20261214T080927.122819Z"
+    },
+    {
+      "hour": "2026-12-14T09:00:00Z",
+      "record_sha256": "64e1230b641f2ceab2c73547472a0175049714115abc670f5bd073901681fc28",
+      "snapshot_id": "20261214T090917.201101Z"
+    },
+    {
+      "hour": "2026-12-14T10:00:00Z",
+      "record_sha256": "b836e220af2e54a8116c3049d28720080d64983e7dceb776767439e73cbc5d39",
+      "snapshot_id": "20261214T100919.279242Z"
+    },
+    {
+      "hour": "2026-12-14T11:00:00Z",
+      "record_sha256": "d8893d8bd5c923e36b71cd399a8cb94f5075ae5972329e3fb9cd14ea26a99ee3",
+      "snapshot_id": "20261214T110914.812514Z"
+    },
+    {
+      "hour": "2026-12-14T12:00:00Z",
+      "record_sha256": "a53b44774f5265690fbec090e078ef5de5ca92fe3f5e8a51423af0270a2a14cd",
+      "snapshot_id": "20261214T120919.774644Z"
+    },
+    {
+      "hour": "2026-12-14T13:00:00Z",
+      "record_sha256": "0d44bac87e5ecc6e959642e885d744c04765b895fd31109b5f4402a75c3ac85f",
+      "snapshot_id": "20261214T130912.186981Z"
+    },
+    {
+      "hour": "2026-12-14T14:00:00Z",
+      "record_sha256": "58fc4c93040f7327a9eae8908b5fb9cd0c5bbbc06a50b96c76aac77338ff215e",
+      "snapshot_id": "20261214T140924.324404Z"
+    },
+    {
+      "hour": "2026-12-14T15:00:00Z",
+      "record_sha256": "76e46a5518f8053bc2621c84a5e4f1255fada3adda3a8fb34e2edea5e7011546",
+      "snapshot_id": "20261214T150921.801134Z"
+    },
+    {
+      "hour": "2026-12-14T16:00:00Z",
+      "record_sha256": "23b39e826f8e9873396a84e9e6ad7b80780695289dc190ee5916d604fc19e77a",
+      "snapshot_id": "20261214T160916.525433Z"
+    },
+    {
+      "hour": "2026-12-14T17:00:00Z",
+      "record_sha256": "6ac65f278e54b52298eb9ca4569e432cdfac7c2e8b7a785ea1c9b06b0bd38a72",
+      "snapshot_id": "20261214T170915.780258Z"
+    },
+    {
+      "hour": "2026-12-14T18:00:00Z",
+      "record_sha256": "51c0f15ec4a5f4b8c87e8c1fd1c2cbdb39d0eb855d2477e230f993eee1127b67",
+      "snapshot_id": "20261214T180911.532343Z"
+    },
+    {
+      "hour": "2026-12-14T19:00:00Z",
+      "record_sha256": "3f772add5dd3c658192ad54289ab125ae841a3d6252a85cf44c783fc5fb9fedd",
+      "snapshot_id": "20261214T190918.763564Z"
+    },
+    {
+      "hour": "2026-12-14T20:00:00Z",
+      "record_sha256": "bf691b320b442d1260e7c24d01a831b4132a8574305d3a6618d58c1eefde24f2",
+      "snapshot_id": "20261214T200920.292887Z"
+    },
+    {
+      "hour": "2026-12-14T21:00:00Z",
+      "record_sha256": "0a15e7836d53c9c2b77c1065a7aa363ff07251d1805467e91dc1f80d77094fc6",
+      "snapshot_id": "20261214T210912.937973Z"
+    },
+    {
+      "hour": "2026-12-14T22:00:00Z",
+      "record_sha256": "d58bde908f5c352aa37ffc507a7599c9d5c9778d9171b776b75529f952e13f10",
+      "snapshot_id": "20261214T220927.701557Z"
+    },
+    {
+      "hour": "2026-12-14T23:00:00Z",
+      "record_sha256": "788f0bf2ded9f6b2341973b7b770fdf4e021fac0a026c5daf4d76a9eb08f43f1",
+      "snapshot_id": "20261214T230920.984709Z"
+    },
+    {
+      "hour": "2026-12-15T00:00:00Z",
+      "record_sha256": "229e55cc3d33d5f253e7f63b5a0b7ba6e768f9bd64dc3f47364fca5916cf97dc",
+      "snapshot_id": "20261215T000907.872731Z"
+    },
+    {
+      "hour": "2026-12-15T01:00:00Z",
+      "record_sha256": "13d279562e56cb5c70f48465789f01ba9f4ef165d39655d7cb1a62364c671e73",
+      "snapshot_id": "20261215T010918.643759Z"
+    },
+    {
+      "hour": "2026-12-15T02:00:00Z",
+      "record_sha256": "65c0b6b92a1484a6f2d92da775f85c855d916dc49abc57e3b97215a5e822bb72",
+      "snapshot_id": "20261215T020919.107936Z"
+    },
+    {
+      "hour": "2026-12-15T03:00:00Z",
+      "record_sha256": "e34b17bf89f17db4fdc07392c485c9ffb30378682ebb255aa3b4cf0dfcc85806",
+      "snapshot_id": "20261215T030928.359997Z"
+    },
+    {
+      "hour": "2026-12-15T04:00:00Z",
+      "record_sha256": "6c83af0f236ca78a6a24ecb3e86b0dc8b5f1ff6402204303de387a761c5bc03a",
+      "snapshot_id": "20261215T040911.654222Z"
+    },
+    {
+      "hour": "2026-12-15T05:00:00Z",
+      "record_sha256": "e8067f179343a5db93c37cc03124fc9be3771518545da5de5cf42d9d8c82946b",
+      "snapshot_id": "20261215T050931.935017Z"
+    },
+    {
+      "hour": "2026-12-15T06:00:00Z",
+      "record_sha256": "e8d8307201c085632b651ad9e8830a87656cce795036abaf9124feaf782ec225",
+      "snapshot_id": "20261215T060256.124946Z"
+    },
+    {
+      "hour": "2026-12-15T07:00:00Z",
+      "record_sha256": "7298266b5cae102bc1dbd3f4a2feabe11ea8f80087e8e70fb5017a0f7370b561",
+      "snapshot_id": "20261215T070918.042473Z"
+    },
+    {
+      "hour": "2026-12-15T08:00:00Z",
+      "record_sha256": "20c6c633ea5022f6b6ea3bc0eccf32163833e57b0ed722d24db5780aee024048",
+      "snapshot_id": "20261215T080926.135085Z"
+    },
+    {
+      "hour": "2026-12-15T09:00:00Z",
+      "record_sha256": "1c7c11dfdfdfc63d13314c24b5be8293bed5f39d2a273b5b1dd5c26cfc5e94f0",
+      "snapshot_id": "20261215T090922.759972Z"
+    },
+    {
+      "hour": "2026-12-15T10:00:00Z",
+      "record_sha256": "ba76629e3a1e12815ec133dba3ba72b68f6545ba889e617323ab2eddc90b213a",
+      "snapshot_id": "20261215T100926.802582Z"
+    },
+    {
+      "hour": "2026-12-15T11:00:00Z",
+      "record_sha256": "2d7dd6603843b9e7add216552535c64cbaeaaded85f02d1b46b391fa1a7c82ff",
+      "snapshot_id": "20261215T110918.676650Z"
+    },
+    {
+      "hour": "2026-12-15T12:00:00Z",
+      "record_sha256": "cdadb3a880ec023cc715b9957842c568623dab0c37d9738cecde974aef8f0533",
+      "snapshot_id": "20261215T120927.051154Z"
+    },
+    {
+      "hour": "2026-12-15T13:00:00Z",
+      "record_sha256": "40772c23d665f51a35d1279eb0deec22664d35118de1d41270018674d9bb17aa",
+      "snapshot_id": "20261215T130901.868171Z"
+    },
+    {
+      "hour": "2026-12-15T14:00:00Z",
+      "record_sha256": "0661ecbcbb4756a3601edcfa79da556b98163c7b949b1d0fce387e31885d907a",
+      "snapshot_id": "20261215T140920.095110Z"
+    },
+    {
+      "hour": "2026-12-15T15:00:00Z",
+      "record_sha256": "41011cdb53455150e1f56092b0d691023eadc3484c9b8ee44187709a043d1145",
+      "snapshot_id": "20261215T150921.171917Z"
+    },
+    {
+      "hour": "2026-12-15T16:00:00Z",
+      "record_sha256": "5757b99ff5ee053f59141627efc404ba1f7592d07903db4339fab09b11ed2aac",
+      "snapshot_id": "20261215T160924.728233Z"
+    },
+    {
+      "hour": "2026-12-15T17:00:00Z",
+      "record_sha256": "e49b8688330b208d528145962b8b7a0d4bd97a12c45939f6fc0fff786d90593e",
+      "snapshot_id": "20261215T170925.950573Z"
+    },
+    {
+      "hour": "2026-12-15T18:00:00Z",
+      "record_sha256": "a7c31242f5e1e918daadadcc76430db688f81e06126f34cf4bd206a53012b11d",
+      "snapshot_id": "20261215T181013.428242Z"
+    },
+    {
+      "hour": "2026-12-15T19:00:00Z",
+      "record_sha256": "c846246f71a96442a30979bdaad76f56f231f88440b25ed2c16951908c59870b",
+      "snapshot_id": "20261215T190918.160648Z"
+    },
+    {
+      "hour": "2026-12-15T20:00:00Z",
+      "record_sha256": "cc983089f457be06a8cc27c7a28d5122fc17a369cfade5650ec67b44b80f7d18",
+      "snapshot_id": "20261215T200919.826127Z"
+    },
+    {
+      "hour": "2026-12-15T21:00:00Z",
+      "record_sha256": "3a151c331729c38c468211f18e61f6cca4747d995ade8fdf4bec9cbf70b05b39",
+      "snapshot_id": "20261215T210922.622591Z"
+    },
+    {
+      "hour": "2026-12-15T22:00:00Z",
+      "record_sha256": "71e5d50823bb198478ac791c7d851cc8c389f156e3aef08577f7c9bad8fb131f",
+      "snapshot_id": "20261215T220908.580866Z"
+    },
+    {
+      "hour": "2026-12-15T23:00:00Z",
+      "record_sha256": "6f008d0d55975193581caad6b397885edc9de9080ee167b583abc9e4c1538c37",
+      "snapshot_id": "20261215T230925.505159Z"
+    },
+    {
+      "hour": "2026-12-16T00:00:00Z",
+      "record_sha256": "001376f194f1399c88b8e72775c699bcaa2adc14ae2425ec3667800e1ac1c030",
+      "snapshot_id": "20261216T000909.066397Z"
+    },
+    {
+      "hour": "2026-12-16T01:00:00Z",
+      "record_sha256": "9c75fb17e7759e567d7db0680c35f6c0be48addae1d2800298e30bd6b53b932d",
+      "snapshot_id": "20261216T010924.516027Z"
+    },
+    {
+      "hour": "2026-12-16T02:00:00Z",
+      "record_sha256": "7531e7746892f0218f25b2ba7abfb9a5e8fde0b55bce31cae089117b592a8aa2",
+      "snapshot_id": "20261216T020647.495802Z"
+    },
+    {
+      "hour": "2026-12-16T03:00:00Z",
+      "record_sha256": "aab6fd703bc33f2f040703d8f3cd0057476f126aa9e50cba32bb4d52b3470927",
+      "snapshot_id": "20261216T030933.469203Z"
+    },
+    {
+      "hour": "2026-12-16T04:00:00Z",
+      "record_sha256": "b5b7e169b49523224c5c6fc6457ba38ebd63b67fdfdaebc4b5f1cd45ed818b20",
+      "snapshot_id": "20261216T040928.216740Z"
+    },
+    {
+      "hour": "2026-12-16T05:00:00Z",
+      "record_sha256": "1d97f67ff0cb3260224df64f45678753c5233ccc8724fa20c484f179636748fd",
+      "snapshot_id": "20261216T051106.191337Z"
+    }
+  ],
+  "intended_next_cycle_utc": "2026-12-16T06:00:00Z",
+  "minimum_cash_weight": 1.0,
+  "missing_required_hours": [],
+  "paper_only": true,
+  "qualified_candidates": [],
+  "report_sha256": "d7102bd5380addea5389f7b4397bba229c5d79abb7d1f3cba4bf161c3521e1e4",
+  "schema_version": "2.1",
+  "selected_candidates": [],
+  "target_weights": {}
+}
